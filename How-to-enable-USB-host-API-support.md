@@ -47,6 +47,10 @@ adb push tablet_core_hardware.xml /system/etc/permissions
 ```
 Reboot.
 
+##Videos:
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/oaXYMx8-SZ4/0.jpg)](https://www.youtube.com/watch?v=oaXYMx8-SZ4)
+
 ##links:
 http://stackoverflow.com/a/11992683/984156
 
